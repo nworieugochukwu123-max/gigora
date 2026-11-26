@@ -13,10 +13,11 @@
 <header><div class="w">
 <a class="logo" href="#/">Gig<i>ora</i></a>
 <form onsubmit="location.hash='#/search/'+encodeURIComponent(this.q.value);return false"><input name="q" placeholder="Search gigs by keyword" aria-label="Search gigs"></form>
+<button id="mb" aria-label="Menu" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button>
 <nav></nav>
 </div></header>
 <main id="app"></main>
-<footer class="w">Gigora is owned by Paul.dev. Demo data only; nothing is charged or sent.</footer>
+<footer class="w"><a href="#/page/how">How it works</a><a href="#/page/terms">Terms</a><a href="#/page/privacy">Privacy</a><p>Gigora is owned by Paul.dev. Demo data only; nothing is charged or sent.</p></footer>
 <script src="script.js"></script>
 </body>
 </html>

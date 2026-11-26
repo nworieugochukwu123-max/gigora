@@ -105,3 +105,16 @@ a.card.nt{transform:none!important}a.card.nt::after{display:none}a.card.nt:hover
 .stars label{font-size:30px;line-height:1;color:var(--line);cursor:pointer;transition:color .2s,scale .2s}
 .stars input:checked~label,.stars label:hover,.stars label:hover~label{color:#f5a524}.stars label:hover{scale:1.2}
 .stars input:focus-visible+label{outline:3px solid var(--acc)}
+
+.hrt{position:absolute;top:10px;right:12px;z-index:2;font-size:22px;line-height:1;color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.45);cursor:pointer;transition:scale .2s,color .2s}
+.hrt.on{color:#ff4d6d}.hrt:hover{scale:1.25}
+.mn{position:relative}.mn>button{background:none;border:0;font:inherit;font-weight:600;cursor:pointer;gap:8px}
+.dd{display:none;position:absolute;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px;min-width:170px;flex-direction:column;box-shadow:0 14px 32px rgba(14,20,36,.14);transform-origin:top right;z-index:9}
+.mn.open .dd{display:flex;animation:pop .25s cubic-bezier(.2,.9,.3,1.3)}.dd a{padding:8px 12px;border-radius:6px}.dd a:hover{background:var(--bg)}
+#mb{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--line);flex:none}.dot.on{background:var(--acc)}
+details{margin-bottom:10px}summary{cursor:pointer;font-weight:600}details[open] p{margin-top:8px;animation:fi .3s}
+.toast{position:fixed;bottom:24px;left:50%;translate:-50% 0;background:var(--ink);color:#fff;padding:12px 22px;border-radius:99px;font-weight:600;z-index:80;animation:tst 2.2s both}
+@keyframes tst{0%{opacity:0;translate:-50% 20px}12%,85%{opacity:1;translate:-50% 0}100%{opacity:0;translate:-50% 10px}}
+footer a{margin-right:18px;font-weight:600;color:var(--ink)}footer p{margin-top:10px}
+@media(max-width:800px){#mb{display:block}nav{display:none;width:100%;flex-direction:column;gap:12px;padding:8px 0}nav.open{display:flex}.dd{position:static;box-shadow:none;margin-top:6px}}
